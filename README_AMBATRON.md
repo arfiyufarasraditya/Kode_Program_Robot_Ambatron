@@ -173,10 +173,6 @@ Walaupun DS3231 tercantum pada rancangan perangkat keras, firmware yang dijelask
 
 ESP32-CAM digunakan sebagai kamera pemantau melalui antarmuka CAMVISION. Tambahkan firmware ESP32-CAM secara terpisah ke repository, misalnya dalam folder `ESP32-CAM/`, setelah file program kameranya siap. Jangan menganggap file firmware utama AMBATRON sudah mencakup program ESP32-CAM.
 
-## Lisensi
-
-Tambahkan jenis lisensi yang sesuai jika repository akan dibagikan atau digunakan kembali oleh pihak lain.
-
 ## Kontributor
 
 - Arfiyu Faras Raditya
